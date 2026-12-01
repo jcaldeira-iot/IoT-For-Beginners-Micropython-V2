@@ -42,7 +42,11 @@ Roboflow publishes your trained model as a *workflow* that you can call through 
 	image_path = '<IMAGE_FILE_NAME>.png'
     ```
 
-    Replace `<HOST>` with `serverless.roboflow.com`. Replace `<API_KEY>` with your Roboflow API key, and `<WORKSPACE>` and `<WORKFLOW_ID>` with the workspace name and the workflow ID of your fruit quality classifier. You can find the workspace name and workflow ID in the *Deploy* panel of your workflow in Roboflow. Replace `<IMAGE_FILE_NAME>` with the name of the image file to be classified.
+	Replace the placeholders as follows:
+	- `<HOST>` with `serverless.roboflow.com`.
+	- `<API_KEY>` with a new API key generated in Roboflow. Go to Workspace **Settings → API Keys → Generate New Key** (click your workspace name in the upper-left corner to access the settings).
+	- `<WORKSPACE>` and `<WORKFLOW_ID>` with your workspace name and fruit quality classifier workflow ID. You can find both in the workflow's **Deploy** panel in Roboflow.
+	- `<IMAGE_FILE_NAME>` with the name of the image file you want to classify.
 
     > ⚠️ Do not share your API key or publish it in a public repository.
 
