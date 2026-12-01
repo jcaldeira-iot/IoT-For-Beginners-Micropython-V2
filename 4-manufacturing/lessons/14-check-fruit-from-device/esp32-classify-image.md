@@ -105,7 +105,7 @@ Roboflow publishes your trained model as a *workflow* that you can call through 
 	print(pred["top"], ":", round(pred["confidence"] * 100, 2),"%")
     ```
 
-> 💁 The response from a workflow can contain several outputs, if you want to print the full response instead, add the following instruction `print(result)`.
+	> 💁 The response from a workflow can contain several outputs, if you want to print the full response instead, add the following instruction `print(result)`.
 
 9. Run your code on the ESP32. You will see the output in the console:
 
