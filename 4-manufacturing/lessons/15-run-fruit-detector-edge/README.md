@@ -173,7 +173,7 @@ You need three things from your Roboflow account:
 1. Inside your VM, create a file called `test.py`:
 
     ```python
-    from inference_sdk import InferenceHTTPClient
+    from inference_sdk import InferenceHTTPClient, InferenceConfiguration
 
     client = InferenceHTTPClient(
         api_url="http://localhost:9001",
